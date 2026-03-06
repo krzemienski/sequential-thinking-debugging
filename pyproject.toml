@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sequential-thinking-debugging"
+version = "0.1.0"
+description = "Step-by-step root cause analysis framework using sequential thinking chains"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+seq-debug = "sequential_thinking_debugging.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
