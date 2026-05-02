@@ -1,5 +1,13 @@
 # Sequential Thinking Debugging
 
+> Python — 84-step root cause analysis with sequential-thinking MCP.
+
+Live site: [withagents.dev/posts/post-13-sequential-thinking](https://withagents.dev/posts/post-13-sequential-thinking)
+Field journal entry: [withagents.dev/posts/post-13-sequential-thinking](https://withagents.dev/posts/post-13-sequential-thinking)
+
+---
+
+
 > Sequential thinking transforms chaotic debugging into systematic root cause analysis across multi-layer systems.
 
 Two days. Four engineers. Nobody could find the bug. Then 84 sequential thinking steps traced it from a React component through 4 system layers to a single off-by-one error in a database query. This framework structures debugging as explicit thinking chains that maintain context across architectural boundaries, propagate quantitative constraints, and trace causality backward from symptoms to root causes.
